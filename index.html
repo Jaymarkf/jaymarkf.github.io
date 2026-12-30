@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jaymark Fernandez — E-commerce Developer</title>
+<meta name="description" content="BigCommerce and Shopify developer in Bulacan, Philippines. Explore Jaymark Fernandez’s custom storefronts, product tables and AI integrations.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#85ffda;--dim:#acb9c7;--line:#23313c}
+body{margin:0;background:#060b12;color:#f6faff;font:16px/1.62 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}a:hover,summary:hover{color:var(--mint)}
+:focus-visible{outline:3px solid #ffa36e;outline-offset:4px}
+.wrap{width:min(1160px,88%);margin:auto}
+nav,footer,.row,.links,.head{display:flex;align-items:center;justify-content:space-between;gap:22px}
+nav{height:86px;border-bottom:1px solid #ffffff18;font-size:15px;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;font-weight:bold;font-size:19px;letter-spacing:-.6px}
+.links{gap:clamp(18px,3vw,42px);color:#d1dae3}
+.btn,button,select{background:transparent;border:1px solid #42505e;border-radius:100px;color:inherit;font:600 14px Arial;padding:13px 21px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:19px;justify-content:center}
+.btn:hover,button:hover{border-color:var(--mint);color:var(--mint)}
+.primary{background:var(--mint);border-color:var(--mint);color:#041712}
+.primary:hover{background:white;color:#041712}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 44% 64% at 75% 48%,#112e45,transparent),radial-gradient(ellipse 35% 65% at 92% 52%,#171533,transparent)}
+.intro{padding:clamp(72px,8vw,122px) 0 102px;position:relative}
+small,.label{font:12px/1.6 'Courier New',monospace;letter-spacing:1.6px;text-transform:uppercase;color:var(--mint)}
+.dot{display:inline-block;background:var(--mint);width:7px;height:7px;border-radius:50%;box-shadow:0 0 13px #52ffd8;margin:0 9px 1px 2px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(76px,8.25vw,124px);letter-spacing:-.077em;line-height:.92;margin:28px 0 24px}
+h1 span{background:linear-gradient(110deg,#eafafa 6%,#83ffe0 54%,#88bafe);background-clip:text;color:transparent}
+.role{font-size:clamp(25px,2.5vw,36px);letter-spacing:-.045em;font-weight:500}
+p{color:var(--dim)}
+.intro p{max-width:min(47%,495px);font-size:18px;margin:12px 0 30px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.actions .btn{padding:16px 24px}
+canvas{position:absolute;width:min(61vw,875px);height:auto;left:74%;top:51%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none}
+#motion{position:absolute;right:0;bottom:26px;padding:10px 14px;font:11px monospace;letter-spacing:1px;color:#c4d3de}
+section{padding:76px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(38px,4.5vw,62px);letter-spacing:-.06em;line-height:1.12;margin:10px 0 34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;align-items:start}
+article{border-radius:19px;border:1px solid var(--line);overflow:hidden;background:#0c131d}
+.cover{aspect-ratio:1.65;display:grid;place-items:center;background:radial-gradient(ellipse at 10% 0%,#ffdd9e,transparent 70%),linear-gradient(135deg,#c68851,#85403c)}
+article:nth-child(2) .cover{background:linear-gradient(145deg,#b9fcdc,#499b94)}
+article:nth-child(3) .cover{background:linear-gradient(145deg,#c6c1ff,#6051bc)}
+.cover img{display:block;width:100%;height:100%;object-fit:cover;min-height:0}
+.demo{width:81%;padding:5%;border-radius:12px;background:#fffaf5;color:#201913;box-shadow:0 16px 30px #110f2540;font-size:13px;line-height:1.45}
+.demo .row{gap:4px;margin:5px 0}
+.demo button,.demo select{font-size:12px;border-color:#bbb;padding:6px 9px;border-radius:6px;background:white;color:#111}
+.demo button:hover,.demo button[aria-pressed=true]{background:#282124;color:white}
+.demo b{font-size:16px;letter-spacing:-.5px}
+.demo output{font-weight:bold}
+.demo.dark{background:#141630;color:white}
+progress{width:100%;accent-color:#9782ff;height:10px}
+.copy{padding:24px}
+h3{font-size:24px;line-height:1.2;letter-spacing:-.04em;margin:12px 0}
+.copy p,details{font-size:15px}
+details{border-top:1px solid var(--line);margin-top:21px}
+summary{cursor:pointer;padding:17px 0 0;list-style:none;font-weight:bold}
+summary::after{content:'+';float:right;color:var(--mint)}
+details[open] summary::after{content:'−'}
+details p{margin:14px 0}
+.copy a,.more a,footer a{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+.more{margin-top:32px}.more a{display:inline-block;margin-left:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:8%}
+.split p{font-size:18px;margin-bottom:16px}
+dl{margin:0}dt{font-weight:bold}dd{color:var(--dim);margin:3px 0 17px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+#contact{background:radial-gradient(ellipse at 5% 110%,#123634,transparent 67%)}
+#contact h2{margin-bottom:16px}
+#contact .actions{margin-top:26px}
+footer{padding:28px 0;color:var(--dim);font-size:14px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.intro p{font-size:16px}canvas{left:77%}}
+@media(max-width:740px){
+nav{height:70px}.brand{font-size:0;gap:0}.links{font-size:14px;gap:16px}nav .btn{padding:10px 14px;gap:6px}
+.intro{padding:52px 0 min(85vw,420px)}
+.intro p{max-width:480px;margin-bottom:22px}
+h1{font-size:clamp(50px,16vw,88px);margin:20px 0}
+canvas{width:min(105vw,540px);left:50%;top:auto;bottom:min(-9vw,-20px);transform:translateX(-50%)}
+.actions .btn{padding:14px 17px;gap:10px}
+.grid,.split{grid-template-columns:1fr;gap:26px}
+section{padding:50px 0}.more a{margin:8px 14px 0 0}.more span{display:block}
+#motion{bottom:10px;background:#081220cc}.demo{max-width:330px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}a,button{transition:color .2s,background .2s,border-color .2s}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="#top" aria-label="Jaymark Fernandez home"><svg width="44" height="34" viewBox="0 0 44 34" aria-hidden="true"><path fill="#85ffda" d="M13 2h9l-8 25-6 5H0l2-7h5zM26 2h18l-2 7H32l-2 5h10l-2 7H28l-4 11h-8z"/></svg>Jaymark F.</a>
+<div class="links"><a href="#work">Work</a><a href="#about">About</a><a class="btn" href="#contact">Contact ↗</a></div>
+</nav>
+<div class="intro wrap">
+<small><i class="dot"></i>Open to remote work</small>
+<h1>Jaymark<br><span>Fernandez</span></h1>
+<div class="role">E-commerce Developer</div>
+<p>I build BigCommerce and Shopify storefronts that make it easier to compare products, choose options and place orders.</p>
+<div class="actions"><a class="btn primary" href="#work">View my work ↓</a><a class="btn" href="https://github.com/Jaymarkf">GitHub ↗</a></div>
+<button id="motion" hidden>Ⅱ PAUSE</button>
+</div>
+<canvas width="1000" height="1000" aria-hidden="true"></canvas>
+</header>
+<main>
+<section class="wrap" id="work">
+<small>01 / Projects</small>
+<h2>Selected work</h2>
+<div class="grid">
+<!-- PROJECT 1. To use a thumbnail, replace the demo div inside .cover with an img. -->
+<article>
+<div class="cover">
+<div class="demo" role="group" aria-label="Illustrative option selector">
+<div class="row"><b style="font-family:Georgia;letter-spacing:1px">ROBUSTOS</b><span>Demo</span></div>
+<div class="row">Pack size <output id="pack">5 pack</output></div>
+<div class="row" id="packs"><button>Single</button><button aria-pressed="true">5 pack</button><button>Box</button></div>
+</div>
+</div>
+<div class="copy"><small>BigCommerce · Freelance</small>
+<h3>Robustos</h3>
+<p>Shoppers can pick product options right on a category page and keep browsing the same list.</p>
+<details><summary>How I built it</summary><p>I built the storefront from a base theme. I used GraphQL and JavaScript to load available options into each product card, so the store could offer selectors without a subscription app.</p><a href="https://robustos.com/">Visit Robustos ↗</a></details></div>
+</article>
+<!-- PROJECT 2 -->
+<article>
+<div class="cover">
+<div class="demo" role="group" aria-label="Illustrative product table">
+<div class="row"><b>Product list</b><output id="qty" aria-live="polite">1 item</output></div>
+<div class="row">Museum board · White <select aria-label="White board quantity"><option>0</option><option selected>1</option><option>2</option><option>3</option></select></div>
+<div class="row">Museum board · Black <select aria-label="Black board quantity"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+</div>
+</div>
+<div class="copy"><small>Shopify · Freelance</small>
+<h3>Product listing table</h3>
+<p>A merchant needed one shopping list for related items while keeping each product separate in Shopify.</p>
+<details><summary>How I built it</summary><p>I matched each product page to a collection and used Liquid to render its products as table rows. The merchant can change which items appear by editing the collection, without rebuilding the catalog as variants.</p></details></div>
+</article>
+<!-- PROJECT 3 -->
+<article>
+<div class="cover">
+<div class="demo dark" role="group" aria-label="Sample project hours">
+<div class="row"><b>Project hours</b><span>Sample data</span></div>
+<progress value="14" max="20" aria-label="Hours used"></progress>
+<div class="row"><output id="hours" aria-live="polite">14 of 20 h used</output><button id="toggle">Remaining</button></div>
+</div>
+</div>
+<div class="copy"><small>AI integration · Staging</small>
+<h3>Client portal</h3>
+<p>Clients can ask about task status, review time spent and see how many project hours remain.</p>
+<details><summary>How I built it</summary><p>At Always Open Commerce, I’m developing a portal that brings Hubstaff project data into an OpenAI ChatKit workspace. The staging version also supports file analysis and report generation. The example above uses fictional hours.</p></details></div>
+</article>
+</div>
+<p class="more"><span>More BigCommerce stores I built</span> <a href="https://aclastore.com/">ACLA Store ↗</a> <a href="https://crownusawholesale.com/">Crown USA Wholesale ↗</a></p>
+</section>
+<section class="wrap split" id="about">
+<div><small>02 / About</small><h2>Behind the work</h2>
+<p>I’m Jaymark, a developer based in Bulacan, Philippines. I’ve spent over five years building and maintaining online stores.</p>
+<p>I joined Always Open Commerce in April 2021 and started taking on freelance builds in 2025. I work on theme development, store migrations and API integrations.</p></div>
+<dl><dt>Storefronts</dt><dd>BigCommerce Stencil, Cornerstone, Shopify Liquid, Dawn, Horizon and WordPress</dd>
+<dt>Development</dt><dd>JavaScript, HTML, CSS, PHP, Handlebars and Git</dd>
+<dt>APIs and data</dt><dd>GraphQL, REST, MySQL, PostgreSQL, OpenAI and ChatKit</dd>
+<dt>Education</dt><dd>Computer System Development and Programming<br>ACLC Malolos, 2017</dd></dl>
+</section>
+<section id="contact"><div class="wrap">
+<small>03 / Contact</small><h2>Let’s talk about your store.</h2>
+<p>I’m open to remote roles across time zones.</p>
+<div class="actions"><a class="btn primary" href="mailto:jaymarkfernandez1122@gmail.com">jaymarkfernandez1122@gmail.com ↗</a><a class="btn" href="https://www.linkedin.com/in/jaymark-fernandez-110b98220/">LinkedIn ↗</a></div>
+</div></section>
+</main>
+<footer class="wrap">© Jaymark Fernandez <a href="#top">Back to top ↑</a></footer>
+<script>
+const $=s=>document.querySelector(s);
+$('#packs')?.addEventListener('click',e=>{
+ if(e.target.tagName!=='BUTTON')return;
+ for(const b of e.currentTarget.children)b.setAttribute('aria-pressed',b===e.target);
+ $('#pack').textContent=e.target.textContent;
+});
+for(const s of document.querySelectorAll('.demo select'))s.onchange=()=>{
+ const n=[...document.querySelectorAll('.demo select')].reduce((a,b)=>a+Number(b.value),0);
+ $('#qty').textContent=n+(n===1?' item':' items');
+};
+if($('#toggle'))$('#toggle').onclick=e=>{
+ const show=e.target.textContent==='Remaining';
+ $('#hours').textContent=show?'6 h remaining':'14 of 20 h used';
+ e.target.textContent=show?'Used':'Remaining';
+};
+// A twisted torus drawn as light filaments, with counter-rotating instrument rings.
+const canvas=$('canvas'),ctx=canvas.getContext('2d'),motion=$('#motion'),media=matchMedia('(prefers-reduced-motion: reduce)');
+const {sin,cos,PI}=Math,tau=2*PI;
+let paused=media.matches,visible=true,frame,time=0,last=0;
+const light=ctx.createLinearGradient(-300,-240,270,270);
+['#a7fff3','#36fbd0','#63cfff','#8170fa','#d0abff'].forEach((color,i)=>light.addColorStop(i/4,color));
+const glow=ctx.createRadialGradient(0,0,4,0,0,178);
+glow.addColorStop(0,'#f9ffff');glow.addColorStop(.035,'#8effff');glow.addColorStop(.16,'#2ce5ff45');glow.addColorStop(1,'#13acff00');
+const circle=(x,y,r)=>{ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fill()};
+function draw(t){
+ ctx.setTransform(1,0,0,1,500,500);ctx.clearRect(-500,-500,1000,1000);
+ ctx.fillStyle=glow;circle(0,0,180);
+ ctx.fillStyle='#a1f9ff';
+ for(let i=1;i<420;i++){
+ const a=i*2.39996+t*.015,r=50+445*Math.sqrt(i/420);
+ ctx.globalAlpha=(.5+.4*sin(i*43+t))*(1-r/610);circle(r*cos(a),r*sin(a),i%11?1:2.3);
+ }
+ ctx.strokeStyle=light;
+ for(let i=0;i<6;i++){
+ ctx.save();ctx.rotate(t*(i%2?-.07:.09)+i*1.7);
+ ctx.globalAlpha=.25+i*.06;ctx.lineWidth=i===3?5:1.3;
+ ctx.setLineDash([[1,9],[95,18,3,12],[2,22],[55,169],[1,6],[]][i]);
+ const r=[409,387,373,364,109,86][i];ctx.beginPath();ctx.arc(0,0,r,0,tau);ctx.stroke();
+ if(i%2){ctx.globalAlpha=1;circle(r,0,4);circle(-r,0,3)}
+ ctx.restore();
+ }
+ ctx.lineWidth=1.25;
+ ctx.rotate(-.38+t*.055);
+ const count=innerWidth<740?62:94;
+ for(let j=0;j<count;j++){
+ const v=tau*j/count;
+ ctx.beginPath();
+ for(let k=0;k<=180;k++){
+ const u=tau*k/180,q=v+3*u+t*.48;
+ const r=231+77*cos(q)+34*sin(3*u-t*.37)+17*cos(2*v+u+t*.6);
+ const x=r*cos(u),y=r*sin(u)*.82+72*sin(q)+25*cos(2*u-t*.45);
+ if(k)ctx.lineTo(x,y);else ctx.moveTo(x,y);
+ }
+ ctx.globalAlpha=.29+.21*cos(v+t*.4);ctx.stroke();
+ }
+ ctx.globalAlpha=1;
+}
+function tick(now){
+ if(now-last>=33){time+=Math.min(64,now-last)/1000;draw(time);last=now}
+ frame=requestAnimationFrame(tick);
+}
+function sync(){
+ cancelAnimationFrame(frame);draw(time);
+ motion.hidden=false;motion.textContent=paused?'▷ PLAY':'Ⅱ PAUSE';
+ motion.setAttribute('aria-label',paused?'Play background animation':'Pause background animation');
+ if(!paused&&visible&&!document.hidden)frame=requestAnimationFrame(tick);
+}
+motion.onclick=()=>{paused=!paused;sync()};
+media.onchange=e=>{paused=e.matches;sync()};
+document.addEventListener('visibilitychange',sync);
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas);
+sync();
+</script>
+<!--
+EDITING PROJECTS
+Search for PROJECT 1, 2 or 3. Edit the heading, first paragraph and details paragraph.
+Upload a 990 x 600 WebP image next to index.html. Keep the cover div and replace
+everything inside it (including the demo div) with, for example,
+<img src="robustos.webp" alt="Pack options on a Robustos category card" loading="lazy" width="990" height="600">
+For a new project, copy this block before the closing grid div and edit it.
+<article>
+  <div class="cover"><img src="store.webp" alt="Describe what the screenshot shows" loading="lazy" width="990" height="600"></div>
+  <div class="copy"><small>Platform · Role</small>
+    <h3>Project name</h3><p>What problem did you solve?</p>
+    <details><summary>How I built it</summary><p>What did you change and what was the result?</p>
+    <a href="https://example.com/">Visit store ↗</a></details>
+  </div>
+</article>
+-->
+</body></html>
