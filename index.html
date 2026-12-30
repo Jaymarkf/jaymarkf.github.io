@@ -108,6 +108,54 @@ body{isolation:isolate}
 #motion{z-index:3}
 
 @media(max-width:380px){.actions .btn{padding:13px 12px;font-size:13px}.intro p{font-size:15px}}
+
+.intro .role{font-size:clamp(23px,2.4vw,35px)}
+.intro p{max-width:min(54%,550px)}
+.platforms{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 0;border-top:1px solid var(--line)}
+.platforms b{display:flex;align-items:center;gap:9px;font-size:17px;letter-spacing:-.5px}
+.platforms svg{width:26px;height:26px}
+.try{width:100%;border-radius:11px;margin-top:20px;color:var(--mint);background:#14272b;border:1px solid #275053}
+.try:hover{background:#1c3c3d}
+.copy .visit{margin-top:15px}
+.workflows{background:linear-gradient(130deg,#0e1c29f5,#071219ed);border:1px solid #253c48;border-radius:22px;padding:clamp(20px,4vw,58px);margin-bottom:70px}
+.lead{max-width:670px;margin:-12px 0 30px;font-size:17px}
+.lab{display:grid;grid-template-columns:32% minmax(0,1fr);gap:24px;align-items:start}
+.picker{display:grid;gap:10px}
+.picker button,.pad button{border-radius:11px;padding:13px 16px}
+.picker button{text-align:left;font-size:16px;line-height:1.55}
+.picker span{display:block;font-size:13px;color:#b5c8da;font-weight:400}
+.picker [aria-pressed=true],.pad [aria-pressed=true]{border-color:var(--mint);background:#143839;color:var(--mint)}
+.pad{background:#09121d;border:1px solid #30424e;border-radius:16px;padding:clamp(16px,2.3vw,30px);min-width:0}
+.pad h3{margin-top:0}
+.pad p,.pad label{font-size:15px}
+.pad label{display:block;margin-top:12px;color:#cad7df}
+.pad input{width:100%;font:inherit;color:white;background:#101e2c;border:1px solid #455464;border-radius:8px;padding:10px 12px;margin:4px 0 5px}
+.pad output,.result{display:block;border-left:3px solid var(--mint);background:#10262d;color:#dcfff8;padding:14px 16px;margin-top:17px;font-size:15px;overflow-wrap:anywhere}
+.pad .actions{margin-top:16px;gap:9px}
+.pad button:disabled{opacity:.5;cursor:default}
+.codebar{display:flex;gap:22px;flex-wrap:wrap;margin-top:24px}
+.codebar a{color:var(--mint);text-decoration:underline;text-underline-offset:5px}
+.timeline{border-left:1px solid #3c696d;padding-left:26px;margin:32px 0}
+.timeline div{position:relative;margin-bottom:30px}
+.timeline div:before{content:"";width:9px;height:9px;background:var(--mint);border-radius:50%;position:absolute;left:-31px;top:9px;box-shadow:0 0 12px #52febd88}
+.timeline h3{font-size:19px;margin:4px 0}
+.timeline p{font-size:15px}
+#about{margin-bottom:60px}
+#about dl{padding-top:16px}
+dialog{width:min(540px,94vw);border:1px solid #42616c;background:#0c1621;color:white;border-radius:22px;padding:clamp(16px,3vw,28px);max-height:90dvh}
+dialog::backdrop{background:#020810df;backdrop-filter:blur(5px)}
+dialog .head button{padding:9px 14px}
+dialog .pad{margin:20px 0}
+dialog .row{gap:10px;padding:12px 0;border-bottom:1px solid #213544;flex-wrap:wrap}
+dialog .qty{display:flex;align-items:center;gap:12px}
+dialog .qty button{padding:8px 12px}
+dialog .qty i{font-style:normal;min-width:1.3em;text-align:center}
+.swatch{display:inline-block;border-radius:50%;width:13px;height:13px;margin-right:8px}
+dialog .guide{min-height:54px;font-size:15px;color:#c6d4e0}
+dialog .label{letter-spacing:1px}
+#contact .btn{overflow-wrap:anywhere}
+@media(max-width:800px){.lab{grid-template-columns:1fr}.picker{grid-template-columns:repeat(3,1fr);gap:6px}.picker button{text-align:center;font-size:13px;padding:12px 3px}.picker span{display:none}.platforms{display:grid;grid-template-columns:1fr 1fr;gap:18px}.platforms b{font-size:15px}.platforms small{grid-column:1/-1}.links a[href="#about"]{display:none}.intro p{max-width:100%}}
+@media(max-width:480px){.intro .actions .btn{font-size:13px;padding:13px 15px}.links{gap:13px}.actions #github{display:none}.brand svg{width:35px}.links .btn{padding:10px}.workflows{width:94%;padding:14px}.workflows h2{font-size:32px;margin-top:18px}.workflows .lead{font-size:15px}.pad button{padding:11px}.pad .row{font-size:14px}.pad .qty{gap:5px}.codebar{gap:12px;font-size:14px}.intro .role{font-size:21px}}
 </style>
 </head>
 <body>
@@ -115,19 +163,24 @@ body{isolation:isolate}
 <header class="hero" id="top">
 <nav class="wrap" aria-label="Main">
 <a class="brand" href="#top" aria-label="Jaymark Fernandez home"><svg width="44" height="34" viewBox="0 0 44 34" aria-hidden="true"><path fill="#85ffda" d="M13 2h9l-8 25-6 5H0l2-7h5zM26 2h18l-2 7H32l-2 5h10l-2 7H28l-4 11h-8z"/></svg>Jaymark F.</a>
-<div class="links"><a href="#work">Work</a><a href="#about">About</a><a class="btn" href="#contact">Contact ↗</a></div>
+<div class="links"><a href="#work">Work</a><a href="#automation">Automation</a><a href="#about">About</a><a class="btn" href="#contact">Contact ↗</a></div>
 </nav>
 <div class="intro wrap">
 <small><i class="dot"></i>Open to remote work</small>
 <h1>Jaymark<br><span>Fernandez</span></h1>
-<div class="role">E-commerce Developer<br><span style="font-size:.73em;color:var(--mint)">AI &amp; Workflow Automation</span></div>
-<p>I build custom BigCommerce and Shopify storefronts. I also automate stock alerts and build AI tools for project reporting.</p>
-<div class="actions"><a class="btn primary" href="#work">View my work ↓</a><a class="btn" href="https://github.com/Jaymarkf">GitHub ↗</a></div>
+<div class="role">E-commerce Developer<br><span style="font-size:.73em;color:var(--mint)">&amp; Automation Specialist</span></div>
+<p>I’ve spent 5+ years building online stores. I use BigCommerce, Shopify and APIs to simplify shopping and help merchants avoid extra app subscriptions.</p>
+<div class="actions"><a class="btn primary" href="#work">View my work ↓</a><a class="btn" href="#contact">Let’s talk ↗</a><a class="btn" id="github" href="https://github.com/Jaymarkf">GitHub ↗</a></div>
 <button id="motion" hidden>Ⅱ PAUSE</button>
 </div>
 
 </header>
-<main>
+<main><div class="wrap platforms" aria-label="Core skills"><small>Core skills</small>
+<b><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#a299ff" d="M2 28 28 3v25Z"/><path fill="#10112b" d="M16 14h6q6 1 3 6 3 6-3 6h-6zm3 3v2h3v-2zm0 4v2h3v-2z"/></svg>BigCommerce</b>
+<b><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="#a3cf55" stroke-width="2" d="M10 13Q12-5 20 4l2 8"/><path fill="#a3cf55" d="M6 10 25 6l4 23L3 27Z"/><text x="10" y="24" font-size="16" fill="#112312" font-style="italic">S</text></svg>Shopify</b>
+<b><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" fill="#f6d956"/><text x="9" y="25" font-size="15" fill="#121212">JS</text></svg>JavaScript</b>
+<b><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 9v14l-13 7L3 23V9Zm0 0 13 21H3ZM3 9l13 21L29 9Z" stroke="#f978c8" stroke-width="2" fill="none"/></svg>GraphQL</b>
+</div>
 <section class="wrap" id="work">
 <small>01 / Projects</small>
 <h2>Selected work</h2>
@@ -138,8 +191,8 @@ body{isolation:isolate}
 <div class="copy"><small>Shopify · Liquid</small>
 <h3>Carpe Diem Markers</h3>
 <p>Shoppers can compare 24 colors on one page, with individual pricing, stock status and quantity controls for each marker.</p>
-<details><summary>How I built it</summary><div class="story"><h4>The catalog</h4><p>The merchant needed a single list for 24 colors while keeping each marker as a separate Shopify product.</p><h4>The build</h4><p>I matched the product page to a collection and used Liquid to render each color’s image, SKU, price, stock status and quantity controls. The merchant can change the lineup by editing the collection. I used Codex to assist development.</p></div></details>
-<a class="visit" href="https://carpediemmarkers.com/products/copic-acrea-paint-markers">Explore the marker list ↗</a></div>
+<details><summary>How I built it</summary><div class="story"><h4>The catalog</h4><p>The merchant needed a single list for 24 colors while keeping each marker as a separate Shopify product.</p><h4>The build</h4><p>I matched the product page to a collection and used Liquid to render each color’s image, SKU, price, stock status and quantity controls. The merchant can change the lineup by editing the collection. I used Codex to assist with development and reviewed the implementation.</p></div></details>
+<button class="try" aria-haspopup="dialog" aria-label="Try Carpe Diem Markers demo">▷ &nbsp; Try the demo</button><a class="visit" href="https://carpediemmarkers.com/products/copic-acrea-paint-markers">Explore the marker list ↗</a></div>
 </article>
 <!-- PROJECT 2 · Robustos -->
 <article>
@@ -148,7 +201,7 @@ body{isolation:isolate}
 <h3>Robustos</h3>
 <p>Shoppers can choose a pack size, see its price and add it to the cart directly from a homepage or category card.</p>
 <details><summary>How I built it</summary><div class="story"><h4>The shopping flow</h4><p>A single and a full box can have very different prices. Shoppers needed to see both before deciding what to add.</p><h4>The build</h4><p>I built the storefront from a base theme. I used GraphQL to retrieve product options and JavaScript to display pack sizes and prices on homepage and category cards. The selection determines which option the card adds to the cart.</p><h4>Why build it into the theme?</h4><p>Shoppers can keep their place in the product list, and the merchant can offer quick ordering without a monthly subscription to a separate product-options app.</p><h4>Restock alerts</h4><p>I connected a custom “Notify me when available” popup to Klaviyo. The goal was to use the store’s existing email platform without adding a monthly subscription for a separate stock-alert app.</p></div></details>
-<a class="visit" href="https://robustos.com/">View the homepage ↗</a></div>
+<button class="try" aria-haspopup="dialog" aria-label="Try Robustos demo">▷ &nbsp; Try the demo</button><a class="visit" href="https://robustos.com/">View the homepage ↗</a></div>
 </article>
 <!-- PROJECT 3 · ACLA Store -->
 <article>
@@ -156,28 +209,247 @@ body{isolation:isolate}
 <div class="copy"><small>BigCommerce · JavaScript</small>
 <h3>ACLA Store</h3>
 <p>One custom product page lets shoppers choose between mitre shears and a replacement blade before setting a quantity.</p>
-<details><summary>How I built it</summary><div class="story"><h4>The product decision</h4><p>The shears and replacement blade have different SKUs and prices. Shoppers need to know which item they’re buying before choosing a quantity.</p><h4>The build</h4><p>I customized the BigCommerce product template and grouped the required choice, quantity buttons and cart actions in one purchase panel. Choosing the blade or the shears updates the displayed SKU and price.</p><h4>Why it matters</h4><p>The customer can compare the tool and its replacement part on the same page. I designed and coded this customization independently, without AI assistance.</p></div></details>
-<a class="visit" href="https://aclastore.com/mitre-shears/">View the product page ↗</a></div>
+<details><summary>How I built it</summary><div class="story"><h4>The product decision</h4><p>The shears and replacement blade have different SKUs and prices. Shoppers need to know which item they’re buying before choosing a quantity.</p><h4>The build</h4><p>I customized the BigCommerce product template and grouped the required choice, quantity buttons and cart actions in one purchase panel. Choosing the blade or the shears updates the displayed SKU and price.</p><h4>Why it matters</h4><p>The customer can compare the tool and its replacement part on the same page. I independently built the selection logic and purchase panel using native BigCommerce features and JavaScript.</p></div></details>
+<button class="try" aria-haspopup="dialog" aria-label="Try ACLA Store demo">▷ &nbsp; Try the demo</button><a class="visit" href="https://aclastore.com/mitre-shears/">View the product page ↗</a></div>
 </article>
 </div>
 <p class="more">More BigCommerce work <a href="https://crownusawholesale.com/">Crown USA Wholesale ↗</a></p>
 </section>
-<section class="wrap split" id="about">
-<div><small>02 / About</small><h2>About me</h2>
-<p>I’m Jaymark, an e-commerce developer based in Bulacan, Philippines. For over five years, I’ve worked on storefront themes, store migrations and API integrations.</p>
-<p>At Always Open Commerce, I build and maintain online stores. I handle independent projects separately, outside my regular working hours.</p></div>
+<section id="automation" class="wrap workflows">
+<small>02 / AI &amp; workflow automation</small>
+<h2>Try a store workflow</h2>
+<p class="lead">I build tools for recurring store tasks. These examples run in your browser with sample data. Change the inputs to see how the results change.</p>
+<div class="lab">
+<div class="picker" role="group" aria-label="Automation examples">
+<button aria-pressed="true">Inventory<span>Reconcile stock by SKU</span></button>
+<button aria-pressed="false">Orders<span>Calculate net sales</span></button>
+<button aria-pressed="false">Copywriter<span>Draft a product description</span></button>
+</div>
+<div id="labBody" class="pad"></div>
+</div>
+<div class="codebar"><a href="https://github.com/Jaymarkf/jaymarkf.github.io/blob/main/workflows.js">Read the workflow code ↗</a><a href="https://github.com/Jaymarkf/CustomWidgetBigcommerce">BigCommerce widgets ↗</a></div>
+</section><section class="wrap split" id="about">
+<div><small>03 / Experience</small><h2>About me</h2>
+<p>I’m Jaymark, an e-commerce developer based in Bulacan, Philippines. I like solving the small problems that slow shoppers down, like opening a new page just to compare two pack sizes.</p>
+<div class="timeline">
+<div><small>April 2021 – Present</small><h3>Web Developer · Always Open Commerce</h3><p>I build and maintain storefronts, support migrations and integrate APIs. My work also includes AI-assisted reporting in a staging environment.</p></div>
+<div><small>Since 2025</small><h3>Independent storefront projects</h3><p>I take on selected builds outside my regular working hours, from base theme setup to custom shopping flows.</p></div>
+</div></div>
 <dl><dt>Storefronts</dt><dd>BigCommerce Stencil, Cornerstone, Shopify Liquid, Dawn, Horizon and WordPress</dd>
 <dt>Development</dt><dd>JavaScript, HTML, CSS, PHP, Handlebars and Git</dd>
-<dt>APIs and data</dt><dd>GraphQL, REST, MySQL, PostgreSQL, OpenAI and ChatKit</dd>
-<dt>AI and workflow automation</dt><dd>AI-assisted reporting, API integrations and Klaviyo back-in-stock notifications</dd>
+<dt>APIs and data</dt><dd>GraphQL, REST, MySQL and PostgreSQL</dd>
+<dt>AI and automation</dt><dd>OpenAI, ChatKit and Klaviyo integrations. I use Codex on selected projects and take responsibility for code review, testing and debugging.</dd>
 <dt>Education</dt><dd>Computer System Development and Programming<br>ACLC Malolos, 2017</dd></dl>
 </section>
 <section id="contact"><div class="wrap">
-<small>03 / Contact</small><h2>Let’s talk about your store.</h2>
-<p>I’m open to remote roles across time zones.</p>
-<div class="actions"><a class="btn primary" href="mailto:jaymarkfernandez1122@gmail.com">jaymarkfernandez1122@gmail.com ↗</a><a class="btn" href="https://www.linkedin.com/in/jaymark-fernandez-110b98220/">LinkedIn ↗</a></div>
-</div></section>
-</main>
+<small>04 / Contact</small><h2>Available for remote work</h2>
+<p>Based in the Philippines (UTC+8). I’m open to full-time remote roles across time zones and selected independent projects.</p>
+<div class="actions"><a class="btn primary" href="mailto:jaymarkfernandez1122@gmail.com">Email Jaymark ↗</a><a class="btn" href="https://www.linkedin.com/in/jaymark-fernandez-110b98220/">LinkedIn ↗</a><a class="btn" href="https://github.com/Jaymarkf">GitHub ↗</a></div>
+<p style="margin-top:18px;overflow-wrap:anywhere">jaymarkfernandez1122@gmail.com</p>
+</div></section></main><dialog id="showcase" aria-labelledby="exampleTitle">
+<div class="head"><small>Interactive example</small><button id="dismiss">Close ×</button></div>
+<h3 id="exampleTitle"></h3>
+<p>Illustrative prices and stock. All actions stay in this demo.</p>
+<div class="pad" id="scene"></div>
+<p class="guide" aria-live="polite"></p>
+<div class="actions"><button class="primary" id="playDemo">▶ Play walkthrough</button><button id="restart">Reset</button></div>
+</dialog>
+<script>
+(()=>{
+const modal=document.querySelector('#showcase'), scene=modal.querySelector('#scene'),guide=modal.querySelector('.guide'),play=modal.querySelector('#playDemo');
+const money=n=>'
+<footer class="wrap">© Jaymark Fernandez <a href="#top">Back to top ↑</a></footer>
+<script>
+// The same vertices and links persist throughout the whole sequence.
+const sky=document.querySelector('#sky'),ctx=sky.getContext('2d'),toggle=document.querySelector('#motion');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const rand=(a,b)=>a+Math.random()*(b-a),mix=(a,b,k)=>a+(b-a)*k;
+let W,H,mobile,paused=reduced.matches,frame,last=0,time=0,drift=0,x=0,y=0,tx=0,ty=0,scroll=0,shade;
+const colors=['#28dfff','#168aea','#ff9124','#ffd05c','#83cfff','#c6efff','#1bf8d7','#258ca9','#65c5ff','#627efd'];
+function light(color,soft){
+ const c=document.createElement('canvas');c.width=c.height=80;
+ const g=c.getContext('2d'),halo=g.createRadialGradient(40,40,0,40,40,40);
+ for(const [r,k] of (soft?[[0,'dc'],[.42,'bb'],[.61,'55'],[1,'00']]:[[0,'ff'],[.17,'ff'],[.21,'72'],[.36,'27'],[1,'00']]))halo.addColorStop(r,color+k);
+ g.fillStyle=halo;g.fillRect(0,0,80,80);
+ if(!soft){g.fillStyle='#ffffffab';g.beginPath();g.arc(40,40,3.6,0,7);g.fill()}
+ return c;
+}
+const sharp=colors.map(c=>light(c,false)),blurred=colors.map(c=>light(c,true));
+const haze=Array.from({length:210},()=>[Math.random(),Math.random(),rand(.3,1.3),rand(0,7)]);
+let rows=[],goal=0,swell=0,wind=.23,deadline=0;
+const ease=u=>u*u*u*(10+u*(6*u-15));
+function phase(t){
+ const segment=t/22,index=Math.floor(segment),u=segment-index;
+ const f=ease(Math.max(0,(u*22-4)/18)),weights=[0,0,0,0];
+ weights[index%4]=1-f;weights[(index+1)%4]=f;
+ return weights;
+}
+function fit(){
+ const width=sky.clientWidth,height=sky.clientHeight;
+ if(width===W&&height===H)return;
+ W=width;H=height;mobile=W<=740;
+ const scale=Math.min(devicePixelRatio,1.55,1740/W,1440/H);
+ sky.width=Math.round(W*scale);sky.height=Math.round(H*scale);ctx.setTransform(scale,0,0,scale,0,0);
+ const cols=Math.min(34,Math.max(14,Math.round(W/48)));
+ if(!rows.length||rows[0].length!==cols+1){
+ rows=Array.from({length:mobile?12:16},(_,i)=>{
+  const depth=i/(mobile?11:15);
+  return Array.from({length:cols+1},(_,j)=>({
+   s:-.14+1.28*(j+rand(-.38,.38))/cols,d:depth+rand(-.028,.028),p:rand(0,6.28),
+   size:rand(.48,1.55),h:rand(-.036,.036),bias:rand(-.16,.16),link:Math.random(),X:0,Y:0,
+   diagonal:Math.random()<.5
+  }))
+ })}
+ shade=ctx.createLinearGradient(0,0,mobile?0:W,mobile?H:0);
+ for(const [p,c] of [[0,'#03081163'],[.32,'#040912ae'],[.5,'#04091275'],[.7,'#04091208'],[1,'#02081209']])shade.addColorStop(p,c);
+ paint();
+}
+function paint(){
+ const {sin,cos,abs}=Math;
+ const weights=phase(time),[wave,globe,air,web]=weights,offset=Math.min(scroll/H,1);
+ const height=Math.min(H,W*1.04),base=H*(mobile ? .76-.19*offset:.47-.05*offset);
+ const radius=Math.min(W*(mobile ? .58:.44),height*.72);
+ const cx=W*((mobile ? .5:.72)+x*.035+.023*sin(time*.107));
+ const cy=base+radius*(.59+.045*sin(time*.14)+y*.08);
+ ctx.clearRect(0,0,W,H);
+ for(let i=0;i<(mobile?80:haze.length);i++){
+  const [s,d,r,p]=haze[i],sx=((s+time*.002*r)%1)*W,sy=base+height*(d-.66)+16*sin(time*.26+p);
+  const size=(mobile?8:15)*r*r;
+  ctx.globalAlpha=(.04+.12*(1+sin(p+time*.34))*.5)*Math.min(1,sx/size,(W-sx)/size);
+  ctx.drawImage(blurred[i%2],sx-size,sy-size,size*2,size*2)
+ }
+ // Broad, subdued illumination behind the network.
+ const glow=ctx.createRadialGradient(cx,cy-radius*.58,0,cx,cy-radius*.58,radius);
+ glow.addColorStop(0,'#176bda');glow.addColorStop(1,'#176bda00');
+ ctx.globalAlpha=.17*globe+.2*web;ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);
+ for(const row of rows)for(const point of row){
+  const {s,d,p,h,bias}=point,z=d*d,u=s*6.5+drift-d*2.9;
+  const X=s+.024*sin(u+d*5)+.009*cos(p+time*.48)+x*(.018+.075*z);
+  const Y=-.135+.53*z+(.1+.055*d)*sin(u)+.063*cos(s*11+d*5-drift*.71)+.042*sin(s*4-d*8+time*.32)+h+.018*sin(p+time*.58)+swell*.064*cos(u*1.6)+y*.084*d;
+  const lon=(s-.5)*2.52+.15*sin(time*.17)+.04*sin(p+time*.23),lat=(d-.16)*1.97;
+  const ring=radius*(1+.014*sin(p+time*.56));
+  const gx=cx+ring*sin(lon),gy=cy-ring*cos(lon)*cos(lat);
+  const looseX=X+.045*sin(d*8+time*.19+p)+.035*cos(time*.3+s*10);
+  const looseY=(d-.47)*.97+.14*sin(s*6+time*.21)+.08*cos(time*.23+p)+y*.12;
+  const webX=.5+(X-.5)*.89+.13*sin(d*6+time*.19)+.055*cos(s*14+time*.22+p)+.1*(mobile?0:1);
+  const webY=(d-.5)*1.22+.1*sin(s*13+time*.13)+.05*cos(p-time*.31)+y*.11;
+  point.X=wave*W*X+globe*gx+air*W*looseX+web*W*webX;
+  point.Y=base+height*(wave*Y+air*looseY+web*webY)+globe*(gy-base);
+  const warm=s+bias<.18+.63*d,variant=p>4.8?1:0;
+  point.color=(warm?2:0)+variant;
+  point.fade=1-air*(point.link<.55 ? .92:.08)-globe*.65*Math.max(0,-lat*2);
+ }
+ for(let i=0;i<rows.length;i++){
+  const row=rows[i],prev=rows[i-1],d=i/(rows.length-1),focus=Math.exp(-((d-.59)**2)*18);
+  const soft=d<.26||d>.83;
+  const softness=soft?wave+air*.48:0;
+  ctx.lineWidth=.76+softness*(d>.83?2.4:.8);
+  for(let j=0;j<row.length;j++){
+   const a=row[j],alpha=((soft ? .085:.15+.45*focus)*wave+.45*globe+.29*air+.43*web)*(.55+.45*a.link)*a.fade;
+   const tint=a.p>4.8?1:0;
+   ctx.beginPath();
+   if(j&&a.link>.08){ctx.moveTo(a.X,a.Y);ctx.lineTo(row[j-1].X,row[j-1].Y)}
+   if(prev){
+    if(a.link<.94){ctx.moveTo(a.X,a.Y);ctx.lineTo(prev[j].X,prev[j].Y)}
+    if(j&&a.link>.22){
+     const l=a.diagonal?a:row[j-1],r=a.diagonal?prev[j-1]:prev[j];
+     ctx.moveTo(l.X,l.Y);ctx.lineTo(r.X,r.Y)
+    }
+   }
+   for(let k=0;k<4;k++)if(weights[k]>0){
+    ctx.globalAlpha=alpha*weights[k];ctx.strokeStyle=colors[k?2+2*k+tint:a.color];ctx.stroke()
+   }
+   const r=(mobile ? .73:1)*a.size*(wave*(soft?3+12*d*d:4+14*d*d)+globe*7+air*(6+9*d)+web*6.5);
+   const brightness=Math.min(1,(wave*(soft ? .2+.53*d:.48+.5*focus)+globe*.86+air*.8+web*.8)*(.86+.2*sin(a.p+time*.86)))*a.fade;
+   for(let k=0;k<4;k++)if(weights[k]>0){
+    ctx.globalAlpha=brightness*weights[k];
+    const sprite=soft&&(k===0||k===2)?blurred:sharp;
+    ctx.drawImage(sprite[k?2+2*k+tint:a.color],a.X-r,a.Y-r,r*2,r*2)
+   }
+  }
+ }
+ ctx.globalAlpha=1;ctx.fillStyle=shade;ctx.fillRect(0,0,W,H);
+}
+function tick(now){
+ frame=requestAnimationFrame(tick);
+ if(now-last<(mobile?29:15))return;
+ const dt=Math.min(.065,(now-last)/1000);last=now;time+=dt;
+ if(time>=deadline){deadline=time+rand(4,9);goal=rand(-1,1)}
+ swell=mix(swell,goal,1-Math.exp(-dt*.4));
+ const step=1-Math.exp(-dt*4);
+ x=mix(x,tx,step);y=mix(y,ty,step);scroll=mix(scroll,scrollY,step);
+ drift+=dt*(wind+.09*swell);paint()
+}
+function sync(){
+ cancelAnimationFrame(frame);toggle.hidden=false;
+ document.body.classList.toggle('static',paused);
+ toggle.textContent=paused?'▷ PLAY':'Ⅱ PAUSE';
+ toggle.setAttribute('aria-label',(paused?'Play':'Pause')+' background animation');
+ if(!paused&&!document.hidden){last=performance.now();frame=requestAnimationFrame(tick)}
+}
+toggle.onclick=()=>{paused=!paused;sync()};
+reduced.onchange=e=>{paused=e.matches;sync()};
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){tx=e.clientX/W-.5;ty=e.clientY/H-.5}},{passive:true});
+addEventListener('resize',fit);document.addEventListener('visibilitychange',sync);
+fit();sync();
+
+</script>
+<!-- To update a project, search for PROJECT 1, 2 or 3. Upload an image next to index.html, then replace the data:image URL in the monitor or phone img src with the filename. Edit the alt text, summary and details. -->
+</body></html>
++(n/100).toFixed(2);
+const items=[['Mandarin','#ff873f'],['Lemon','#ffed78'],['Sky blue','#60baff']];
+const steps=[
+ [['Choose an orange marker.', 'more0'],['Add another orange marker.', 'more0'],['Include a blue marker from the same list.', 'more2'],['Review the quantity and subtotal for both colors.', 'summary']],
+ [['Compare pack sizes without leaving the product card.', 'box'],['Add the selected box to the sample cart.', 'buy'],['Check the sold-out option.', 'empty'],['Preview the stock alert signup.', 'notify'],['Simulate a restock event. No email is sent.', 'restock']],
+ [['Choose the replacement blade and check its SKU.', 'blade'],['Increase the quantity to two.', 'plus'],['Compare the price of two shears.', 'tool'],['Return to the replacement blades.', 'blade'],['Review the selected item and subtotal.', 'summary']]
+];
+let kind,timer,index,qty,pack,count,cart,notice,stock,running=false;
+function paint(){
+ const action=(id,label,on)=>'<button data-act="'+id+'"'+(on===undefined?'':' aria-pressed="'+on+'"')+'>'+label+'</button>';
+ let body='',result='';
+ if(kind===0){
+  body='<b>Marker list · 3 sample colors</b>'+items.map(([name,color],i)=>'<div class="row"><span><i class="swatch" style="background:'+color+'"></i>'+name+'</span><span class="qty"><button aria-label="Remove one '+name+'" data-act="less'+i+'" '+(qty[i]?'':'disabled')+'>−</button><i>'+qty[i]+'</i><button aria-label="Add one '+name+'" data-act="more'+i+'">+</button></span></div>').join('');
+  const sum=qty.reduce((a,b)=>a+b,0);
+  result=sum+' selected × $3.50 = '+money(sum*350);
+ }else if(kind===1){
+  body='<b>Product card · Choose a pack</b><div class="actions">'+action('single','Single',pack===0)+action('box','Box of 10',pack===1)+action('empty','Box of 20',pack===2)+'</div>';
+  const price=[5000,50000,100000][pack];
+  body+='<div class="row"><b>'+money(price)+'</b>'+((pack!==2||stock)?action('buy','Add to demo cart'):action('notify','Notify me when available'))+'</div>';
+  if(pack===2&&!stock)body+='<p>Sold out</p>'+(notice?'<div class="actions">'+action('restock','Simulate restock')+'</div>':'');
+  result='Demo cart · '+cart.length+' added · '+money(cart.reduce((a,b)=>a+b,0))+(notice?(stock?' · Sample alert ready.':' · Sample signup saved for Box of 20.'):'');
+ }else{
+  const unit=pack?795:2735;
+  body='<b>Mitre shears · Choose an item</b><div class="actions">'+action('tool','Shears',!pack)+action('blade','Replacement blade',!!pack)+'</div><div class="row"><span>'+(pack?'DE431491':'DE431490')+' · '+money(unit)+'</span><span class="qty"><button data-act="minus" aria-label="Decrease quantity" '+(count===1?'disabled':'')+'>−</button><i>'+count+'</i><button aria-label="Increase quantity" data-act="plus">+</button></span></div>';
+  result=count+' × '+(pack?'replacement blade':'mitre shears')+' · '+money(unit*count);
+ }
+ scene.innerHTML=body+'<output>'+result+'</output>';
+}
+function act(id){
+ if(id.startsWith('more'))qty[+id.slice(-1)]++;
+ if(id.startsWith('less'))qty[+id.slice(-1)]=Math.max(0,qty[+id.slice(-1)]-1);
+ if(['tool','single'].includes(id))pack=0;
+ if(['blade','box'].includes(id))pack=1;
+ if(id==='empty')pack=2;
+ if(id==='plus')count++;
+ if(id==='minus')count=Math.max(1,count-1);
+ if(id==='buy')cart.push([5000,50000,100000][pack]);
+ if(id==='notify')notice=true;
+ if(id==='restock')stock=true;
+ paint();
+}
+function stop(){clearTimeout(timer);running=false;play.textContent='▶ Play walkthrough'}
+function reset(){stop();index=0;qty=[0,0,0];pack=0;cart=[];count=1;notice=stock=false;guide.textContent='Try the controls or play a guided walkthrough.';paint()}
+function next(){
+ if(index>=steps[kind].length){stop();guide.textContent='Walkthrough complete. Try a different selection or reset.';return}
+ const [text,id]=steps[kind][index++];guide.textContent=index+' / '+steps[kind].length+' · '+text;act(id);timer=setTimeout(next,3800)
+}
+play.onclick=()=>{if(running){stop();play.textContent='▶ Continue';return}if(!index||index===steps[kind].length)reset();running=true;play.textContent='Ⅱ Pause';next()};
+scene.onclick=e=>{const id=e.target.dataset.act;if(!id)return;stop();index=0;act(id);guide.textContent='Demo updated. Try another option or replay the walkthrough.';scene.querySelector('[data-act="'+id+'"]')?.focus({preventScroll:true})};
+modal.querySelector('#dismiss').onclick=()=>modal.close();
+modal.querySelector('#restart').onclick=reset;modal.onclose=stop;
+document.querySelectorAll('button.try').forEach((b,i)=>b.onclick=()=>{kind=i;modal.querySelector('#exampleTitle').textContent=['Carpe Diem Markers','Robustos','ACLA Store'][i];reset();modal.showModal()});
+})();
+</script><script defer src="./workflows.js"></script>
 <footer class="wrap">© Jaymark Fernandez <a href="#top">Back to top ↑</a></footer>
 <script>
 // The same vertices and links persist throughout the whole sequence.
