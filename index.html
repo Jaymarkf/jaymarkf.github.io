@@ -114,8 +114,6 @@ body{isolation:isolate}
 .platforms{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 0;border-top:1px solid var(--line)}
 .platforms b{display:flex;align-items:center;gap:9px;font-size:17px;letter-spacing:-.5px}
 .platforms svg{width:26px;height:26px}
-.try{width:100%;border-radius:11px;margin-top:20px;color:var(--mint);background:#14272b;border:1px solid #275053}
-.try:hover{background:#1c3c3d}
 .copy .visit{margin-top:15px}
 .workflows{background:linear-gradient(130deg,#0e1c29f5,#071219ed);border:1px solid #253c48;border-radius:22px;padding:clamp(20px,4vw,58px);margin-bottom:70px}
 .lead{max-width:670px;margin:-12px 0 30px;font-size:17px}
@@ -142,20 +140,9 @@ body{isolation:isolate}
 .timeline p{font-size:15px}
 #about{margin-bottom:60px}
 #about dl{padding-top:16px}
-dialog{width:min(540px,94vw);border:1px solid #42616c;background:#0c1621;color:white;border-radius:22px;padding:clamp(16px,3vw,28px);max-height:90dvh}
-dialog::backdrop{background:#020810df;backdrop-filter:blur(5px)}
-dialog .head button{padding:9px 14px}
-dialog .pad{margin:20px 0}
-dialog .row{gap:10px;padding:12px 0;border-bottom:1px solid #213544;flex-wrap:wrap}
-dialog .qty{display:flex;align-items:center;gap:12px}
-dialog .qty button{padding:8px 12px}
-dialog .qty i{font-style:normal;min-width:1.3em;text-align:center}
-.swatch{display:inline-block;border-radius:50%;width:13px;height:13px;margin-right:8px}
-dialog .guide{min-height:54px;font-size:15px;color:#c6d4e0}
-dialog .label{letter-spacing:1px}
 #contact .btn{overflow-wrap:anywhere}
 @media(max-width:800px){.lab{grid-template-columns:1fr}.picker{grid-template-columns:repeat(3,1fr);gap:6px}.picker button{text-align:center;font-size:13px;padding:12px 3px}.picker span{display:none}.platforms{display:grid;grid-template-columns:1fr 1fr;gap:18px}.platforms b{font-size:15px}.platforms small{grid-column:1/-1}.links a[href="#about"]{display:none}.intro p{max-width:100%}}
-@media(max-width:480px){.intro .actions .btn{font-size:13px;padding:13px 15px}.links{gap:13px}.actions #github{display:none}.brand svg{width:35px}.links .btn{padding:10px}.workflows{width:94%;padding:14px}.workflows h2{font-size:32px;margin-top:18px}.workflows .lead{font-size:15px}.pad button{padding:11px}.pad .row{font-size:14px}.pad .qty{gap:5px}.codebar{gap:12px;font-size:14px}.intro .role{font-size:21px}}
+@media(max-width:480px){.intro .actions .btn{font-size:13px;padding:13px 15px}.links{gap:13px}.actions #github{display:none}.brand svg{width:35px}.links .btn{padding:10px}.workflows{width:94%;padding:14px}.workflows h2{font-size:32px;margin-top:18px}.workflows .lead{font-size:15px}.pad button{padding:11px}.codebar{gap:12px;font-size:14px}.intro .role{font-size:21px}}
 </style>
 </head>
 <body>
@@ -192,7 +179,7 @@ dialog .label{letter-spacing:1px}
 <h3>Carpe Diem Markers</h3>
 <p>Shoppers can compare 24 colors on one page, with individual pricing, stock status and quantity controls for each marker.</p>
 <details><summary>How I built it</summary><div class="story"><h4>The catalog</h4><p>The merchant needed a single list for 24 colors while keeping each marker as a separate Shopify product.</p><h4>The build</h4><p>I matched the product page to a collection and used Liquid to render each color’s image, SKU, price, stock status and quantity controls. The merchant can change the lineup by editing the collection. I used Codex to assist with development and reviewed the implementation.</p></div></details>
-<button class="try" aria-haspopup="dialog" aria-label="Try Carpe Diem Markers demo">▷ &nbsp; Try the demo</button><a class="visit" href="https://carpediemmarkers.com/products/copic-acrea-paint-markers">Explore the marker list ↗</a></div>
+<a class="visit" href="https://carpediemmarkers.com/products/copic-acrea-paint-markers">Explore the marker list ↗</a></div>
 </article>
 <!-- PROJECT 2 · Robustos -->
 <article>
@@ -201,7 +188,7 @@ dialog .label{letter-spacing:1px}
 <h3>Robustos</h3>
 <p>Shoppers can choose a pack size, see its price and add it to the cart directly from a homepage or category card.</p>
 <details><summary>How I built it</summary><div class="story"><h4>The shopping flow</h4><p>A single and a full box can have very different prices. Shoppers needed to see both before deciding what to add.</p><h4>The build</h4><p>I built the storefront from a base theme. I used GraphQL to retrieve product options and JavaScript to display pack sizes and prices on homepage and category cards. The selection determines which option the card adds to the cart.</p><h4>Why build it into the theme?</h4><p>Shoppers can keep their place in the product list, and the merchant can offer quick ordering without a monthly subscription to a separate product-options app.</p><h4>Restock alerts</h4><p>I connected a custom “Notify me when available” popup to Klaviyo. The goal was to use the store’s existing email platform without adding a monthly subscription for a separate stock-alert app.</p></div></details>
-<button class="try" aria-haspopup="dialog" aria-label="Try Robustos demo">▷ &nbsp; Try the demo</button><a class="visit" href="https://robustos.com/">View the homepage ↗</a></div>
+<a class="visit" href="https://robustos.com/">View the homepage ↗</a></div>
 </article>
 <!-- PROJECT 3 · ACLA Store -->
 <article>
@@ -210,7 +197,7 @@ dialog .label{letter-spacing:1px}
 <h3>ACLA Store</h3>
 <p>One custom product page lets shoppers choose between mitre shears and a replacement blade before setting a quantity.</p>
 <details><summary>How I built it</summary><div class="story"><h4>The product decision</h4><p>The shears and replacement blade have different SKUs and prices. Shoppers need to know which item they’re buying before choosing a quantity.</p><h4>The build</h4><p>I customized the BigCommerce product template and grouped the required choice, quantity buttons and cart actions in one purchase panel. Choosing the blade or the shears updates the displayed SKU and price.</p><h4>Why it matters</h4><p>The customer can compare the tool and its replacement part on the same page. I independently built the selection logic and purchase panel using native BigCommerce features and JavaScript.</p></div></details>
-<button class="try" aria-haspopup="dialog" aria-label="Try ACLA Store demo">▷ &nbsp; Try the demo</button><a class="visit" href="https://aclastore.com/mitre-shears/">View the product page ↗</a></div>
+<a class="visit" href="https://aclastore.com/mitre-shears/">View the product page ↗</a></div>
 </article>
 </div>
 <p class="more">More BigCommerce work <a href="https://crownusawholesale.com/">Crown USA Wholesale ↗</a></p>
@@ -246,71 +233,7 @@ dialog .label{letter-spacing:1px}
 <p>Based in the Philippines (UTC+8). I’m open to full-time remote roles across time zones and selected independent projects.</p>
 <div class="actions"><a class="btn primary" href="mailto:jaymarkfernandez1122@gmail.com">Email Jaymark ↗</a><a class="btn" href="https://www.linkedin.com/in/jaymark-fernandez-110b98220/">LinkedIn ↗</a><a class="btn" href="https://github.com/Jaymarkf">GitHub ↗</a></div>
 <p style="margin-top:18px;overflow-wrap:anywhere">jaymarkfernandez1122@gmail.com</p>
-</div></section></main><dialog id="showcase" aria-labelledby="exampleTitle">
-<div class="head"><small>Interactive example</small><button id="dismiss">Close ×</button></div>
-<h3 id="exampleTitle"></h3>
-<p>Illustrative prices and stock. All actions stay in this demo.</p>
-<div class="pad" id="scene"></div>
-<p class="guide" aria-live="polite"></p>
-<div class="actions"><button class="primary" id="playDemo">▶ Play walkthrough</button><button id="restart">Reset</button></div>
-</dialog>
-<script>
-(()=>{
-const modal=document.querySelector('#showcase'), scene=modal.querySelector('#scene'),guide=modal.querySelector('.guide'),play=modal.querySelector('#playDemo');
-const money=n=>'$'+(n/100).toFixed(2);
-const items=[['Mandarin','#ff873f'],['Lemon','#ffed78'],['Sky blue','#60baff']];
-const steps=[
- [['Choose an orange marker.', 'more0'],['Add another orange marker.', 'more0'],['Include a blue marker from the same list.', 'more2'],['Review the quantity and subtotal for both colors.', 'summary']],
- [['Compare pack sizes without leaving the product card.', 'box'],['Add the selected box to the sample cart.', 'buy'],['Check the sold-out option.', 'empty'],['Preview the stock alert signup.', 'notify'],['Simulate a restock event. No email is sent.', 'restock']],
- [['Choose the replacement blade and check its SKU.', 'blade'],['Increase the quantity to two.', 'plus'],['Compare the price of two shears.', 'tool'],['Return to the replacement blades.', 'blade'],['Review the selected item and subtotal.', 'summary']]
-];
-let kind,timer,index,qty,pack,count,cart,notice,stock,running=false;
-function paint(){
- const action=(id,label,on)=>'<button data-act="'+id+'"'+(on===undefined?'':' aria-pressed="'+on+'"')+'>'+label+'</button>';
- let body='',result='';
- if(kind===0){
-  body='<b>Marker list · 3 sample colors</b>'+items.map(([name,color],i)=>'<div class="row"><span><i class="swatch" style="background:'+color+'"></i>'+name+'</span><span class="qty"><button aria-label="Remove one '+name+'" data-act="less'+i+'" '+(qty[i]?'':'disabled')+'>−</button><i>'+qty[i]+'</i><button aria-label="Add one '+name+'" data-act="more'+i+'">+</button></span></div>').join('');
-  const sum=qty.reduce((a,b)=>a+b,0);
-  result=sum+' selected × $3.50 = '+money(sum*350);
- }else if(kind===1){
-  body='<b>Product card · Choose a pack</b><div class="actions">'+action('single','Single',pack===0)+action('box','Box of 10',pack===1)+action('empty','Box of 20',pack===2)+'</div>';
-  const price=[5000,50000,100000][pack];
-  body+='<div class="row"><b>'+money(price)+'</b>'+((pack!==2||stock)?action('buy','Add to demo cart'):action('notify','Notify me when available'))+'</div>';
-  if(pack===2&&!stock)body+='<p>Sold out</p>'+(notice?'<div class="actions">'+action('restock','Simulate restock')+'</div>':'');
-  result='Demo cart · '+cart.length+' added · '+money(cart.reduce((a,b)=>a+b,0))+(notice?(stock?' · Sample alert ready.':' · Sample signup saved for Box of 20.'):'');
- }else{
-  const unit=pack?795:2735;
-  body='<b>Mitre shears · Choose an item</b><div class="actions">'+action('tool','Shears',!pack)+action('blade','Replacement blade',!!pack)+'</div><div class="row"><span>'+(pack?'DE431491':'DE431490')+' · '+money(unit)+'</span><span class="qty"><button data-act="minus" aria-label="Decrease quantity" '+(count===1?'disabled':'')+'>−</button><i>'+count+'</i><button aria-label="Increase quantity" data-act="plus">+</button></span></div>';
-  result=count+' × '+(pack?'replacement blade':'mitre shears')+' · '+money(unit*count);
- }
- scene.innerHTML=body+'<output>'+result+'</output>';
-}
-function act(id){
- if(id.startsWith('more'))qty[+id.slice(-1)]++;
- if(id.startsWith('less'))qty[+id.slice(-1)]=Math.max(0,qty[+id.slice(-1)]-1);
- if(['tool','single'].includes(id))pack=0;
- if(['blade','box'].includes(id))pack=1;
- if(id==='empty')pack=2;
- if(id==='plus')count++;
- if(id==='minus')count=Math.max(1,count-1);
- if(id==='buy')cart.push([5000,50000,100000][pack]);
- if(id==='notify')notice=true;
- if(id==='restock')stock=true;
- paint();
-}
-function stop(){clearTimeout(timer);running=false;play.textContent='▶ Play walkthrough'}
-function reset(){stop();index=0;qty=[0,0,0];pack=0;cart=[];count=1;notice=stock=false;guide.textContent='Try the controls or play a guided walkthrough.';paint()}
-function next(){
- if(index>=steps[kind].length){stop();guide.textContent='Walkthrough complete. Try a different selection or reset.';return}
- const [text,id]=steps[kind][index++];guide.textContent=index+' / '+steps[kind].length+' · '+text;act(id);timer=setTimeout(next,3800)
-}
-play.onclick=()=>{if(running){stop();play.textContent='▶ Continue';return}if(!index||index===steps[kind].length)reset();running=true;play.textContent='Ⅱ Pause';next()};
-scene.onclick=e=>{const id=e.target.dataset.act;if(!id)return;stop();index=0;act(id);guide.textContent='Demo updated. Try another option or replay the walkthrough.';scene.querySelector('[data-act="'+id+'"]')?.focus({preventScroll:true})};
-modal.querySelector('#dismiss').onclick=()=>modal.close();
-modal.querySelector('#restart').onclick=reset;modal.onclose=stop;
-document.querySelectorAll('button.try').forEach((b,i)=>b.onclick=()=>{kind=i;modal.querySelector('#exampleTitle').textContent=['Carpe Diem Markers','Robustos','ACLA Store'][i];reset();modal.showModal()});
-})();
-</script><script defer src="./workflows.js"></script>
+</div></section></main><script defer src="./workflows.js"></script>
 <footer class="wrap">© Jaymark Fernandez <a href="#top">Back to top ↑</a></footer>
 <script>
 // The same vertices and links persist throughout the whole sequence.
