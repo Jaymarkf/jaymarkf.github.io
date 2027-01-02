@@ -1,20 +1,20 @@
 # Jaymark Fernandez · E-commerce development
 
-[Live portfolio](https://jaymarkf.github.io/) · [Storefront walkthroughs](https://jaymarkf.github.io/#work) · [Automation examples](https://jaymarkf.github.io/#automation)
+[Live portfolio](https://jaymarkf.github.io/) · [Storefront projects](https://jaymarkf.github.io/#work) · [Automation examples](https://jaymarkf.github.io/#automation)
 
-## What to try
+## Selected storefront projects
 
-- **Carpe Diem Markers** — combine colors and watch the subtotal change.
-- **Robustos** — switch pack sizes, add a selection, or try the sold-out option and simulate a restock.
-- **ACLA Store** — switch between the tool and replacement part to update the SKU and price.
+- **Carpe Diem Markers** — A Shopify collection displays 24 individually managed colors on one page.
+- **Robustos** — BigCommerce product card options and a custom Klaviyo restock signup.
+- **ACLA Store** — A purchase panel updates the SKU and price for the selected tool or replacement part.
 
-These are independent interactive illustrations with sample data. No client source, customer details, production calls or emails are required.
+The separate automation examples use sample data and run locally in the browser.
 
 ## Run locally
 
 Clone this repository and run `python -m http.server 8000` from the project root. Open http://localhost:8000 in a modern browser. There are no build dependencies.
 
-- [index.html](index.html) contains the responsive layout, device previews, accessible dialog walkthroughs and canvas animation. The pause control and system motion preference affect the canvas.
+- [index.html](index.html) contains the responsive layout, device previews, storefront case studies and canvas animation. The pause control and system motion preference affect the canvas.
 - [workflows.js](workflows.js) computes available stock and net sales in integer cents. The product draft tool uses the browser's on-device language model when available and labels its template fallback.
 
 ## Check the calculations
