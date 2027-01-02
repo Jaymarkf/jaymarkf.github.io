@@ -115,24 +115,31 @@ body{isolation:isolate}
 .platforms b{display:flex;align-items:center;gap:9px;font-size:17px;letter-spacing:-.5px}
 .platforms svg{width:26px;height:26px}
 .copy .visit{margin-top:15px}
-.workflows{background:linear-gradient(130deg,#0e1c29f5,#071219ed);border:1px solid #253c48;border-radius:22px;padding:clamp(20px,4vw,58px);margin-bottom:70px}
-.lead{max-width:670px;margin:-12px 0 30px;font-size:17px}
-.lab{display:grid;grid-template-columns:32% minmax(0,1fr);gap:24px;align-items:start}
-.picker{display:grid;gap:10px}
-.picker button,.pad button{border-radius:11px;padding:13px 16px}
-.picker button{text-align:left;font-size:16px;line-height:1.55}
-.picker span{display:block;font-size:13px;color:#b5c8da;font-weight:400}
-.picker [aria-pressed=true],.pad [aria-pressed=true]{border-color:var(--mint);background:#143839;color:var(--mint)}
-.pad{background:#09121d;border:1px solid #30424e;border-radius:16px;padding:clamp(16px,2.3vw,30px);min-width:0}
-.pad h3{margin-top:0}
-.pad p,.pad label{font-size:15px}
-.pad label{display:block;margin-top:12px;color:#cad7df}
-.pad input{width:100%;font:inherit;color:white;background:#101e2c;border:1px solid #455464;border-radius:8px;padding:10px 12px;margin:4px 0 5px}
-.pad output,.result{display:block;border-left:3px solid var(--mint);background:#10262d;color:#dcfff8;padding:14px 16px;margin-top:17px;font-size:15px;overflow-wrap:anywhere}
-.pad .actions{margin-top:16px;gap:9px}
-.pad button:disabled{opacity:.5;cursor:default}
-.codebar{display:flex;gap:22px;flex-wrap:wrap;margin-top:24px}
-.codebar a{color:var(--mint);text-decoration:underline;text-underline-offset:5px}
+.workflows{margin-bottom:30px}
+.workflows h2{margin-bottom:12px}
+.flowpair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.flowmap{--wire:#62f5d2;--wash:#163832;min-width:0;border:1px solid #28424b;border-radius:20px;padding:clamp(15px,2vw,29px);background:radial-gradient(circle at 55% 32%,#1230388a,transparent 65%),radial-gradient(#28404a88 .7px,transparent 1px) 0 0/17px 17px,#09131df7}
+.flowmap:nth-child(2){--wire:#a8b6ff;--wash:#242c50;background:radial-gradient(circle at 55% 32%,#2023449c,transparent 65%),radial-gradient(#36435e88 .7px,transparent 1px) 0 0/17px 17px,#0b1321f7}
+.flowmap h3{font-size:clamp(20px,2vw,26px);margin:0 0 25px;display:flex;align-items:center;gap:12px}
+.flowmap h3 span{font:13px monospace;color:var(--wire);border:1px solid var(--wire);border-radius:8px;padding:6px}
+.station{display:flex;align-items:center;gap:14px;position:relative;background:#0d1d2a;border:1px solid #395066;border-radius:12px;padding:12px 16px;width:min(90%,350px);margin:auto;min-height:76px;z-index:1}
+.station b{display:block;font-size:16px;line-height:1.35;letter-spacing:-.02em}
+.station em{display:block;font:normal 13px/1.4 system-ui;color:#b9cbdc;margin-top:3px}
+.station svg{width:38px;height:38px;flex:none;padding:8px;background:var(--wash);color:var(--wire);border-radius:10px}
+.fork{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fork .station{width:100%;height:100%;flex-direction:column;gap:7px;text-align:center;padding:12px 6px}
+.fork .station svg{height:30px;width:30px;padding:5px}
+.station:last-child:not(.fork *){border-color:var(--wire)}
+.wiring{display:block;width:100%;height:54px;overflow:visible;fill:none;stroke:var(--wire);stroke-width:1.5}
+.wiring path{vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.wiring .rail{opacity:.35}
+.wiring .charge{stroke-dasharray:12 108;stroke-dashoffset:13;stroke-width:2.8;filter:drop-shadow(0 0 4px var(--wire));animation:conduct 6.4s linear infinite;animation-delay:var(--delay)}
+.wiring circle{fill:#ecfffc;stroke-width:2;filter:drop-shadow(0 0 4px var(--wire))}
+@keyframes conduct{0%{stroke-dashoffset:13}26%,100%{stroke-dashoffset:-104}}
+.static .wiring .charge{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.wiring .charge{animation:none;stroke-dashoffset:-40}}
+@media(max-width:890px){.flowpair{grid-template-columns:1fr}.flowmap{max-width:560px;width:100%;margin:auto}}
+@media(max-width:480px){.station{width:100%;padding:10px;gap:9px}.station b{font-size:15px}.fork{gap:8px}.station em{font-size:12px}.wiring{height:46px}.flowmap h3{font-size:19px}.flowmap h3 span{padding:4px}}
 .timeline{border-left:1px solid #3c696d;padding-left:26px;margin:32px 0}
 .timeline div{position:relative;margin-bottom:30px}
 .timeline div:before{content:"";width:9px;height:9px;background:var(--mint);border-radius:50%;position:absolute;left:-31px;top:9px;box-shadow:0 0 12px #52febd88}
@@ -141,8 +148,8 @@ body{isolation:isolate}
 #about{margin-bottom:60px}
 #about dl{padding-top:16px}
 #contact .btn{overflow-wrap:anywhere}
-@media(max-width:800px){.lab{grid-template-columns:1fr}.picker{grid-template-columns:repeat(3,1fr);gap:6px}.picker button{text-align:center;font-size:13px;padding:12px 3px}.picker span{display:none}.platforms{display:grid;grid-template-columns:1fr 1fr;gap:18px}.platforms b{font-size:15px}.platforms small{grid-column:1/-1}.links a[href="#about"]{display:none}.intro p{max-width:100%}}
-@media(max-width:480px){.intro .actions .btn{font-size:13px;padding:13px 15px}.links{gap:13px}.actions #github{display:none}.brand svg{width:35px}.links .btn{padding:10px}.workflows{width:94%;padding:14px}.workflows h2{font-size:32px;margin-top:18px}.workflows .lead{font-size:15px}.pad button{padding:11px}.codebar{gap:12px;font-size:14px}.intro .role{font-size:21px}}
+@media(max-width:800px){.platforms{display:grid;grid-template-columns:1fr 1fr;gap:18px}.platforms b{font-size:15px}.platforms small{grid-column:1/-1}.links a[href="#about"]{display:none}.intro p{max-width:100%}}
+@media(max-width:480px){.intro .actions .btn{font-size:13px;padding:13px 15px}.links{gap:13px}.actions #github{display:none}.brand svg{width:35px}.links .btn{padding:10px}.workflows{width:94%;padding:14px}.workflows h2{font-size:32px;margin-top:18px}.intro .role{font-size:21px}}
 </style>
 </head>
 <body>
@@ -204,18 +211,12 @@ body{isolation:isolate}
 </section>
 <section id="automation" class="wrap workflows">
 <small>02 / AI &amp; workflow automation</small>
-<h2>Try a store workflow</h2>
-<p class="lead">I build tools for recurring store tasks. These examples run in your browser with sample data. Change the inputs to see how the results change.</p>
-<div class="lab">
-<div class="picker" role="group" aria-label="Automation examples">
-<button aria-pressed="true">Inventory<span>Reconcile stock by SKU</span></button>
-<button aria-pressed="false">Orders<span>Calculate net sales</span></button>
-<button aria-pressed="false">Copywriter<span>Draft a product description</span></button>
-</div>
-<div id="labBody" class="pad"></div>
-</div>
-<div class="codebar"><a href="https://github.com/Jaymarkf/jaymarkf.github.io/blob/main/workflows.js">Read the workflow code ↗</a><a href="https://github.com/Jaymarkf/CustomWidgetBigcommerce">BigCommerce widgets ↗</a></div>
-</section><section class="wrap split" id="about">
+<h2>Store automation workflows</h2>
+<p>Two illustrative workflows for managing inventory and preparing products for sale.</p>
+<div class="flowpair">
+<div class="flowmap"><h3><span>01</span>Inventory &amp; price sync</h3><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5H22V19H2Z M2 5L12 13L22 5"/></svg><div><b>Receive supplier CSV</b><em>Gmail · Daily inventory feed</em></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:0s"><path class="rail" d="M200 0V54"/><path class="charge" pathLength="100" d="M200 0V54"/><circle cx="200" cy="3" r="3"/><circle cx="200" cy="51" r="3"/></svg><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10A9 9 0 0 1 20 8L21 4M20 8H15M21 14A9 9 0 0 1 4 16L3 20M4 16H9"/></svg><div><b>Match SKUs and check prices</b><em>Compare stock, cost and margin limits</em></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:1.55s"><path class="rail" d="M200 0V18L189 29H108L97 40V54"/><path class="charge" pathLength="100" d="M200 0V18L189 29H108L97 40V54"/><path class="rail" d="M200 0V18L211 29H292L303 40V54"/><path class="charge" pathLength="100" d="M200 0V18L211 29H292L303 40V54"/><circle cx="200" cy="3" r="3"/><circle cx="97" cy="51" r="3"/><circle cx="303" cy="51" r="3"/></svg><div class="fork"><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L9 18L21 5"/></svg><div><b>Within limits</b><em>Queue valid changes</em></div></div><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z M9 12A3 3 0 1 0 15 12A3 3 0 1 0 9 12"/></svg><div><b>Exceptions</b><em>Hold for review</em></div></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:3.1s"><path class="rail" d="M97 0V14L108 25H189L200 36V54"/><path class="charge" pathLength="100" d="M97 0V14L108 25H189L200 36V54"/><path class="rail" d="M303 0V14L292 25H211L200 36V54"/><path class="charge" pathLength="100" d="M303 0V14L292 25H211L200 36V54"/><circle cx="97" cy="3" r="3"/><circle cx="303" cy="3" r="3"/><circle cx="200" cy="51" r="3"/></svg><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7L12 2L21 7V17L12 22L3 17Z M3 7L12 12L21 7 M12 12V22"/></svg><div><b>Update BigCommerce</b><em>Apply approved changes only</em></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:4.65s"><path class="rail" d="M200 0V54"/><path class="charge" pathLength="100" d="M200 0V54"/><circle cx="200" cy="3" r="3"/><circle cx="200" cy="51" r="3"/></svg><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3V21H22 M8 16V11 M13 16V5 M18 16V8"/></svg><div><b>Send a sync report</b><em>Updated, skipped and flagged SKUs</em></div></div></div>
+<div class="flowmap"><h3><span>02</span>AI product creation</h3><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2H14L20 8V22H5Z M14 2V8H20 M9 12H16M9 16H16"/></svg><div><b>Import product files</b><em>Google Drive · Spreadsheet and images</em></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:0s"><path class="rail" d="M200 0V54"/><path class="charge" pathLength="100" d="M200 0V54"/><circle cx="200" cy="3" r="3"/><circle cx="200" cy="51" r="3"/></svg><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10A9 9 0 0 1 20 8L21 4M20 8H15M21 14A9 9 0 0 1 4 16L3 20M4 16H9"/></svg><div><b>Validate the catalog</b><em>Flag duplicate SKUs and missing fields</em></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:1.55s"><path class="rail" d="M200 0V18L189 29H108L97 40V54"/><path class="charge" pathLength="100" d="M200 0V18L189 29H108L97 40V54"/><path class="rail" d="M200 0V18L211 29H292L303 40V54"/><path class="charge" pathLength="100" d="M200 0V18L211 29H292L303 40V54"/><circle cx="200" cy="3" r="3"/><circle cx="97" cy="51" r="3"/><circle cx="303" cy="51" r="3"/></svg><div class="fork"><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3Q10 12 2 13Q10 14 10 22Q11 14 19 13Q11 12 10 3Z M19 2V8 M16 5H22"/></svg><div><b>Draft copy with AI</b><em>Use verified product facts</em></div></div><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3H22V21H2Z M2 17L8 11L13 16L17 12L22 17 M14 8H15"/></svg><div><b>Prepare images</b><em>Resize and convert to WebP</em></div></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:3.1s"><path class="rail" d="M97 0V14L108 25H189L200 36V54"/><path class="charge" pathLength="100" d="M97 0V14L108 25H189L200 36V54"/><path class="rail" d="M303 0V14L292 25H211L200 36V54"/><path class="charge" pathLength="100" d="M303 0V14L292 25H211L200 36V54"/><circle cx="97" cy="3" r="3"/><circle cx="303" cy="3" r="3"/><circle cx="200" cy="51" r="3"/></svg><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7L12 2L21 7V17L12 22L3 17Z M3 7L12 12L21 7 M12 12V22"/></svg><div><b>Create a Shopify draft</b><em>Combine copy, images and product data</em></div></div><svg class="wiring" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 400 54" style="--delay:4.65s"><path class="rail" d="M200 0V54"/><path class="charge" pathLength="100" d="M200 0V54"/><circle cx="200" cy="3" r="3"/><circle cx="200" cy="51" r="3"/></svg><div class="station"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z M9 12A3 3 0 1 0 15 12A3 3 0 1 0 9 12"/></svg><div><b>Review before publishing</b><em>Merchant checks accuracy and pricing</em></div></div></div>
+</div></section><section class="wrap split" id="about">
 <div><small>03 / Experience</small><h2>About me</h2>
 <p>I’m Jaymark, an e-commerce developer based in Bulacan, Philippines. I like solving the small problems that slow shoppers down, like opening a new page just to compare two pack sizes.</p>
 <div class="timeline">
@@ -233,7 +234,7 @@ body{isolation:isolate}
 <p>Based in the Philippines (UTC+8). I’m open to full-time remote roles across time zones and selected independent projects.</p>
 <div class="actions"><a class="btn primary" href="mailto:jaymarkfernandez1122@gmail.com">Email Jaymark ↗</a><a class="btn" href="https://www.linkedin.com/in/jaymark-fernandez-110b98220/">LinkedIn ↗</a><a class="btn" href="https://github.com/Jaymarkf">GitHub ↗</a></div>
 <p style="margin-top:18px;overflow-wrap:anywhere">jaymarkfernandez1122@gmail.com</p>
-</div></section></main><script defer src="./workflows.js"></script>
+</div></section></main>
 <footer class="wrap">© Jaymark Fernandez <a href="#top">Back to top ↑</a></footer>
 <script>
 // The same vertices and links persist throughout the whole sequence.
